@@ -1,6 +1,6 @@
 # 🔎 Automação de Pesquisa no YouTube com Python e Selenium
 
-##🤖 Um robozinho programador que faz o trabalho chato por mim: pesquisar vídeos de programação no YouTube!
+🤖 Um robozinho programador que faz o trabalho chato por mim: pesquisar vídeos de programação no YouTube!
 
 Bem-vindo! Este projeto é uma demonstração prática de automação web, desenvolvida para ilustrar como controlar um navegador e interagir com elementos de uma página, como campos de formulário e botões.
 
